@@ -1,0 +1,14 @@
+ENTERPRISE VULNERABILITY REPORT
+========================================
+Target: 192.168.153.3
+Scan Time: 2025-12-23 19:17:06
+
+[HIGH] vsftpd 2.3.4
+[HIGH] telnet
+[HIGH] UnrealIRCd
+[HIGH] bindshell
+[HIGH] ProFTPD
+[MEDIUM] Apache httpd
+[MEDIUM] MySQL
+[MEDIUM] PostgreSQL
+[MEDIUM] Tomcat
